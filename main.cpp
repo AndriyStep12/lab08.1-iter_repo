@@ -41,7 +41,7 @@ void changeSymbols(char* str, char* &newString)
 {
 	size_t len = strlen(str);
 	int index = 0;
-	for (int i = 0; i < len-1; i++)
+	for (int i = 0; i < len; i++)
 	{
 		if (str[i] == ',' && str[i + 1] == '-')
 		{
